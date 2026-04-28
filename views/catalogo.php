@@ -239,7 +239,7 @@
 <div class="header">
     <div class="container">
         <div class="d-flex justify-content-between align-items-center">
-            <h1>Mini E-commerce</h1>
+            <h1>Techstore</h1>
             <button class="btn-light" onclick="toggleCart()">
                 Carrito <span class="bg-danger" id="cartCount">0</span>
             </button>
@@ -407,7 +407,7 @@
 
 <footer>
     <p>Yesica Guadalupe Gutierrez Zarate - Negocios Electronicos II</p>
-    <p>&copy; 2026 Mi Tienda Online - Todos los derechos reservados</p>
+    <p>&copy; 2026 Techstore - Todos los derechos reservados</p>
 </footer>
 
 </body>
